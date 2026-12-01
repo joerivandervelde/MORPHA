@@ -62,11 +62,11 @@ sudo apt install dos2unix # use to convert line endings of script you want to ru
 pip install CrossMap
 ```
 
-BCFtools: download and compile 1.23.1 (or later)
+BCFtools: download and compile 1.25 (recommended)
 ```
-wget https://github.com/samtools/bcftools/releases/download/1.23.1/bcftools-1.23.1.tar.bz2
-tar -xjf bcftools-1.23.1.tar.bz2
-cd bcftools-1.23.1
+wget https://github.com/samtools/bcftools/releases/download/1.25/bcftools-1.25.tar.bz2
+tar -xjf bcftools-1.25.tar.bz2
+cd bcftools-1.25
 ./configure
 make
 sudo make install
